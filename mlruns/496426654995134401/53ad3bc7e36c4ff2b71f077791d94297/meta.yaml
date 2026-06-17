@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/bplpr/agricast/mlruns/496426654995134401/53ad3bc7e36c4ff2b71f077791d94297/artifacts
+end_time: 1781675332804
+entry_point_name: ''
+experiment_id: '496426654995134401'
+lifecycle_stage: active
+run_id: 53ad3bc7e36c4ff2b71f077791d94297
+run_name: xgb_NO5-TOMATO-HYBRID_20260617_0148
+run_uuid: 53ad3bc7e36c4ff2b71f077791d94297
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1781675327888
+status: 3
+tags: []
+user_id: bplpr

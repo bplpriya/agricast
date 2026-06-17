@@ -1,0 +1,20 @@
+artifact_path: model_NO5-PEPPER-GREEN
+flavors:
+  python_function:
+    data: model.xgb
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.11.9
+  xgboost:
+    code: null
+    data: model.xgb
+    model_class: xgboost.sklearn.XGBRegressor
+    model_format: xgb
+    xgb_version: 2.0.3
+mlflow_version: 2.10.0
+model_size_bytes: 917588
+model_uuid: 29904e3e536a44b8943c33464e587009
+run_id: 672ba5b3ef554d62bad5d90241df83ba
+utc_time_created: '2026-06-16 23:40:52.192231'

@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/bplpr/agricast/mlruns/496426654995134401/0cff9c4b75864fdfa4b707377057889c/artifacts
+end_time: 1781675286725
+entry_point_name: ''
+experiment_id: '496426654995134401'
+lifecycle_stage: active
+run_id: 0cff9c4b75864fdfa4b707377057889c
+run_name: xgb_BEJO-ONION-RED_20260617_0148
+run_uuid: 0cff9c4b75864fdfa4b707377057889c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1781675281712
+status: 3
+tags: []
+user_id: bplpr

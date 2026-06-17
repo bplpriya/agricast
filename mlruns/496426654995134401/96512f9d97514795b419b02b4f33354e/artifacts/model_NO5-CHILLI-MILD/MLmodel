@@ -1,0 +1,20 @@
+artifact_path: model_NO5-CHILLI-MILD
+flavors:
+  python_function:
+    data: model.xgb
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.11.9
+  xgboost:
+    code: null
+    data: model.xgb
+    model_class: xgboost.sklearn.XGBRegressor
+    model_format: xgb
+    xgb_version: 2.0.3
+mlflow_version: 2.10.0
+model_size_bytes: 902108
+model_uuid: e45965687f8c4d2c9eedb27dc2dd0f80
+run_id: 96512f9d97514795b419b02b4f33354e
+utc_time_created: '2026-06-17 05:48:28.943799'

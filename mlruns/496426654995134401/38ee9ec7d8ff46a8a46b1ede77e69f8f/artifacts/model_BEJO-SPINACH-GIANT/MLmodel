@@ -1,0 +1,20 @@
+artifact_path: model_BEJO-SPINACH-GIANT
+flavors:
+  python_function:
+    data: model.xgb
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.11.9
+  xgboost:
+    code: null
+    data: model.xgb
+    model_class: xgboost.sklearn.XGBRegressor
+    model_format: xgb
+    xgb_version: 2.0.3
+mlflow_version: 2.10.0
+model_size_bytes: 905636
+model_uuid: ad852aa067ba479586c999823d1e01f6
+run_id: 38ee9ec7d8ff46a8a46b1ede77e69f8f
+utc_time_created: '2026-06-16 23:40:24.703108'

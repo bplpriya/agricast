@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/bplpr/agricast/mlruns/496426654995134401/0ab109f2b4434aaba133b3f8e1a2a8b0/artifacts
+end_time: 1781668625255
+entry_point_name: ''
+experiment_id: '496426654995134401'
+lifecycle_stage: active
+run_id: 0ab109f2b4434aaba133b3f8e1a2a8b0
+run_name: xgb_NO5-BRINJAL-LONG_20260616_2356
+run_uuid: 0ab109f2b4434aaba133b3f8e1a2a8b0
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1781668614729
+status: 3
+tags: []
+user_id: bplpr

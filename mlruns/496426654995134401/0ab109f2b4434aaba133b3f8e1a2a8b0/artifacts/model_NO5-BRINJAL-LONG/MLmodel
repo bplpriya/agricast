@@ -1,0 +1,20 @@
+artifact_path: model_NO5-BRINJAL-LONG
+flavors:
+  python_function:
+    data: model.xgb
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.11.9
+  xgboost:
+    code: null
+    data: model.xgb
+    model_class: xgboost.sklearn.XGBRegressor
+    model_format: xgb
+    xgb_version: 2.0.3
+mlflow_version: 2.10.0
+model_size_bytes: 977996
+model_uuid: bebe993955034183bff5e3d1c1e9389c
+run_id: 0ab109f2b4434aaba133b3f8e1a2a8b0
+utc_time_created: '2026-06-17 03:56:57.027945'

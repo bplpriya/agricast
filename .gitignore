@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+.venv/
+venv/
+*.egg-info/
+.DS_Store
+models/*.pkl
+data/*.csv
+mlflow_data/
+postgres_data/
+*.log
+.idea/
+.vscode/

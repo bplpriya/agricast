@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/bplpr/agricast/mlruns/496426654995134401/d4c5af172420427aa7e5b1c1013db881/artifacts
+end_time: 1781668792210
+entry_point_name: ''
+experiment_id: '496426654995134401'
+lifecycle_stage: active
+run_id: d4c5af172420427aa7e5b1c1013db881
+run_name: xgb_NO5-PEPPER-GREEN_20260616_2359
+run_uuid: d4c5af172420427aa7e5b1c1013db881
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1781668786938
+status: 3
+tags: []
+user_id: bplpr

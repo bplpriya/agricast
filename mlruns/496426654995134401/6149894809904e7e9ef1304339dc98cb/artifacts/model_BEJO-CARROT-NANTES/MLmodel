@@ -1,0 +1,20 @@
+artifact_path: model_BEJO-CARROT-NANTES
+flavors:
+  python_function:
+    data: model.xgb
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.11.9
+  xgboost:
+    code: null
+    data: model.xgb
+    model_class: xgboost.sklearn.XGBRegressor
+    model_format: xgb
+    xgb_version: 2.0.3
+mlflow_version: 2.10.0
+model_size_bytes: 845156
+model_uuid: 67ff330b45af4983b535791e721a6b36
+run_id: 6149894809904e7e9ef1304339dc98cb
+utc_time_created: '2026-06-17 03:56:04.834706'

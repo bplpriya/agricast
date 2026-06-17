@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/bplpr/agricast/mlruns/496426654995134401/7094fc85ca954d919f9821cc873f3b31/artifacts
+end_time: 1781653201690
+entry_point_name: ''
+experiment_id: '496426654995134401'
+lifecycle_stage: active
+run_id: 7094fc85ca954d919f9821cc873f3b31
+run_name: xgb_BEJO-CARROT-NANTES_20260616_1939
+run_uuid: 7094fc85ca954d919f9821cc873f3b31
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1781653195430
+status: 3
+tags: []
+user_id: bplpr

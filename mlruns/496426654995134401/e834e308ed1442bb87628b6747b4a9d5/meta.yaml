@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/bplpr/agricast/mlruns/496426654995134401/e834e308ed1442bb87628b6747b4a9d5/artifacts
+end_time: 1781675293310
+entry_point_name: ''
+experiment_id: '496426654995134401'
+lifecycle_stage: active
+run_id: e834e308ed1442bb87628b6747b4a9d5
+run_name: xgb_BEJO-SPINACH-GIANT_20260617_0148
+run_uuid: e834e308ed1442bb87628b6747b4a9d5
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1781675288472
+status: 3
+tags: []
+user_id: bplpr

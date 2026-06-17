@@ -1,0 +1,20 @@
+artifact_path: model_NO5-TOMATO-HYBRID
+flavors:
+  python_function:
+    data: model.xgb
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.11.9
+  xgboost:
+    code: null
+    data: model.xgb
+    model_class: xgboost.sklearn.XGBRegressor
+    model_format: xgb
+    xgb_version: 2.0.3
+mlflow_version: 2.10.0
+model_size_bytes: 936020
+model_uuid: 1114c3f960414b9d9c27d8b4e7793031
+run_id: 5fa18173856d498b9092580d3ed32bf5
+utc_time_created: '2026-06-17 03:58:15.769759'

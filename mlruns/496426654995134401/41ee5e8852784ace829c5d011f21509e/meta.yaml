@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/bplpr/agricast/mlruns/496426654995134401/41ee5e8852784ace829c5d011f21509e/artifacts
+end_time: 1781675279985
+entry_point_name: ''
+experiment_id: '496426654995134401'
+lifecycle_stage: active
+run_id: 41ee5e8852784ace829c5d011f21509e
+run_name: xgb_BEJO-CUCUMBER-HYBRID_20260617_0147
+run_uuid: 41ee5e8852784ace829c5d011f21509e
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1781675275054
+status: 3
+tags: []
+user_id: bplpr

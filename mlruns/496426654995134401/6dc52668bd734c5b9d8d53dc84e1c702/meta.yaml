@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/bplpr/agricast/mlruns/496426654995134401/6dc52668bd734c5b9d8d53dc84e1c702/artifacts
+end_time: 1781675326324
+entry_point_name: ''
+experiment_id: '496426654995134401'
+lifecycle_stage: active
+run_id: 6dc52668bd734c5b9d8d53dc84e1c702
+run_name: xgb_NO5-TOMATO-CHERRY_20260617_0148
+run_uuid: 6dc52668bd734c5b9d8d53dc84e1c702
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1781675321307
+status: 3
+tags: []
+user_id: bplpr

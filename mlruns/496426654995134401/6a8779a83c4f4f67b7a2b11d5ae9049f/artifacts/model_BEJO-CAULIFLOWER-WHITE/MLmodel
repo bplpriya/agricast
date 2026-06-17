@@ -1,0 +1,20 @@
+artifact_path: model_BEJO-CAULIFLOWER-WHITE
+flavors:
+  python_function:
+    data: model.xgb
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.11.9
+  xgboost:
+    code: null
+    data: model.xgb
+    model_class: xgboost.sklearn.XGBRegressor
+    model_format: xgb
+    xgb_version: 2.0.3
+mlflow_version: 2.10.0
+model_size_bytes: 790436
+model_uuid: da2901a70d444f6396e4a5929af65d1a
+run_id: 6a8779a83c4f4f67b7a2b11d5ae9049f
+utc_time_created: '2026-06-17 03:56:08.255983'

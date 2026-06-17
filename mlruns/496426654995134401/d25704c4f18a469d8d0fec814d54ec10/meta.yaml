@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/bplpr/agricast/mlruns/496426654995134401/d25704c4f18a469d8d0fec814d54ec10/artifacts
+end_time: 1781668728041
+entry_point_name: ''
+experiment_id: '496426654995134401'
+lifecycle_stage: active
+run_id: d25704c4f18a469d8d0fec814d54ec10
+run_name: xgb_BEJO-CABBAGE-GOLDEN_20260616_2358
+run_uuid: d25704c4f18a469d8d0fec814d54ec10
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1781668720601
+status: 3
+tags: []
+user_id: bplpr

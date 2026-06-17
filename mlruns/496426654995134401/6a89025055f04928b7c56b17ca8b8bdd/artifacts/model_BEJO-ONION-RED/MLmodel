@@ -1,0 +1,20 @@
+artifact_path: model_BEJO-ONION-RED
+flavors:
+  python_function:
+    data: model.xgb
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.11.9
+  xgboost:
+    code: null
+    data: model.xgb
+    model_class: xgboost.sklearn.XGBRegressor
+    model_format: xgb
+    xgb_version: 2.0.3
+mlflow_version: 2.10.0
+model_size_bytes: 964100
+model_uuid: 17886187fb62472082dfe50246b4385b
+run_id: 6a89025055f04928b7c56b17ca8b8bdd
+utc_time_created: '2026-06-17 03:56:33.571536'
