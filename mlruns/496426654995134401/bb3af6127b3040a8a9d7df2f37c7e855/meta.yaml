@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/bplpr/agricast/mlruns/496426654995134401/bb3af6127b3040a8a9d7df2f37c7e855/artifacts
+end_time: 1782678349591
+entry_point_name: ''
+experiment_id: '496426654995134401'
+lifecycle_stage: active
+run_id: bb3af6127b3040a8a9d7df2f37c7e855
+run_name: xgb_BEJO-CAULIFLOWER-WHITE_20260628_1625
+run_uuid: bb3af6127b3040a8a9d7df2f37c7e855
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1782678346082
+status: 3
+tags: []
+user_id: bplpr

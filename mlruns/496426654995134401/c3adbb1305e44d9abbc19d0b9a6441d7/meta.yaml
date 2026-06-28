@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/Users/bplpr/agricast/mlruns/496426654995134401/c3adbb1305e44d9abbc19d0b9a6441d7/artifacts
+end_time: 1782678371966
+entry_point_name: ''
+experiment_id: '496426654995134401'
+lifecycle_stage: active
+run_id: c3adbb1305e44d9abbc19d0b9a6441d7
+run_name: xgb_NO5-CHILLI-HOT_20260628_1626
+run_uuid: c3adbb1305e44d9abbc19d0b9a6441d7
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1782678368500
+status: 3
+tags: []
+user_id: bplpr

@@ -17,20 +17,20 @@ BRANDS = ["NO.5 Seeds", "Bejo Seeds"]
 
 CROP_VARIETIES = {
     "NO.5 Seeds": [
-        ("NO5-CHILLI-HOT", "Chilli", 45.0),
-        ("NO5-CHILLI-MILD", "Chilli", 38.0),
-        ("NO5-TOMATO-HYBRID", "Tomato", 62.0),
-        ("NO5-TOMATO-CHERRY", "Tomato", 55.0),
-        ("NO5-PEPPER-GREEN", "Pepper", 40.0),
-        ("NO5-BRINJAL-LONG", "Brinjal", 35.0),
+        ("NO5-CHILLI-HOT", "Chilli", 100000.0),
+        ("NO5-CHILLI-MILD", "Chilli", 100000.0),
+        ("NO5-TOMATO-HYBRID", "Tomato", 95000.0),
+        ("NO5-TOMATO-CHERRY", "Tomato", 95000.0),
+        ("NO5-PEPPER-GREEN", "Pepper", 90000.0),
+        ("NO5-BRINJAL-LONG", "Brinjal", 80000.0),
     ],
     "Bejo Seeds": [
-        ("BEJO-CABBAGE-GOLDEN", "Cabbage", 58.0),
-        ("BEJO-CAULIFLOWER-WHITE", "Cauliflower", 65.0),
-        ("BEJO-ONION-RED", "Onion", 42.0),
-        ("BEJO-CARROT-NANTES", "Carrot", 48.0),
-        ("BEJO-SPINACH-GIANT", "Spinach", 30.0),
-        ("BEJO-CUCUMBER-HYBRID", "Cucumber", 52.0),
+        ("BEJO-CABBAGE-GOLDEN", "Cabbage", 85000.0),
+        ("BEJO-CAULIFLOWER-WHITE", "Cauliflower", 95000.0),
+        ("BEJO-ONION-RED", "Onion", 75000.0),
+        ("BEJO-CARROT-NANTES", "Carrot", 85000.0),
+        ("BEJO-SPINACH-GIANT", "Spinach", 70000.0),
+        ("BEJO-CUCUMBER-HYBRID", "Cucumber", 90000.0),
     ]
 }
 

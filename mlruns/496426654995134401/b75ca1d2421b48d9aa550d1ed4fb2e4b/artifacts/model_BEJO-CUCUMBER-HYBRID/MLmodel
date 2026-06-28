@@ -1,0 +1,20 @@
+artifact_path: model_BEJO-CUCUMBER-HYBRID
+flavors:
+  python_function:
+    data: model.xgb
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.xgboost
+    python_version: 3.11.9
+  xgboost:
+    code: null
+    data: model.xgb
+    model_class: xgboost.sklearn.XGBRegressor
+    model_format: xgb
+    xgb_version: 2.0.3
+mlflow_version: 2.10.0
+model_size_bytes: 928676
+model_uuid: 4ed09f7d44694e488b658e9634d760b8
+run_id: b75ca1d2421b48d9aa550d1ed4fb2e4b
+utc_time_created: '2026-06-28 20:25:51.115282'
